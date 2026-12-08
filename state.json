@@ -1,14 +1,14 @@
 {
   "started": "2026-10-24 20:15 UTC",
   "start_price": 71859.7,
-  "last_candle": 1796643000,
-  "last_price": 43987.2,
+  "last_candle": 1796692500,
+  "last_price": 43174.6,
   "portfolios": {
     "trend": {
-      "cash": 0.0,
-      "btc": 0.00037526961067804775,
-      "trades": 69,
-      "fees": 5.416547302744159
+      "cash": 16.129238218411796,
+      "btc": 0.0,
+      "trades": 70,
+      "fees": 5.481323359846215
     },
     "rsi": {
       "cash": 16.32864553991695,
