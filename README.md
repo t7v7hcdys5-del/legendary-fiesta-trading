@@ -2,14 +2,14 @@
 ## Aktueller Stand
 
 **Gestartet:** 2026-10-24 20:15 UTC  
-**Letztes Update:** 2026-12-26 13:30 UTC  
-**Bitcoin-Preis:** 46.057,10 € (Start: 71.859,70 €)
+**Letztes Update:** 2026-12-26 18:15 UTC  
+**Bitcoin-Preis:** 46.360,10 € (Start: 71.859,70 €)
 
 | Strategie | Kontostand | Ergebnis | Trades | Gezahlte Gebühren | Gerade |
 |---|---:|---:|---:|---:|---|
-| Trendfolge (EMA 12/48) | 15,40 € | -35,82 % | 90 | 6,76 € | in Euro |
+| Trendfolge (EMA 12/48) | 15,33 € | -36,11 % | 91 | 6,82 € | in Bitcoin |
 | Gegenbewegung (RSI 14) | 16,30 € | -32,07 % | 40 | 3,36 € | in Euro |
-| Kaufen & Halten (Vergleich) | 15,31 € | -36,20 % | 1 | 0,10 € | in Bitcoin |
+| Kaufen & Halten (Vergleich) | 15,41 € | -35,78 % | 1 | 0,10 € | in Bitcoin |
 
 ![Verlauf des Kontostands](chart.svg)
 
